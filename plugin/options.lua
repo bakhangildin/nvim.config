@@ -48,3 +48,5 @@ vim.api.nvim_create_autocmd("TextYankPost", {
     }
   end,
 })
+
+opt.fileencodings = "ucs-bom,utf-8,cp1251,default,latin1"
