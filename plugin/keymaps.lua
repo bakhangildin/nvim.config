@@ -1,7 +1,5 @@
 local set = vim.keymap.set
 
--- set("i", "jj", "<ESC>")
-
 set("v", "J", ":m '>+1<CR>gv=gv")
 set("v", "K", ":m '<-2<CR>gv=gv")
 
@@ -13,7 +11,6 @@ set("n", "N", "Nzzzv")
 set("n", "<C-j>", "<cmd>cnext<CR>zz")
 set("n", "<C-k>", "<cmd>cprev<CR>zz")
 
--- Toggle hlsearch if it's on, otherwise just do "enter"
 set("n", "<CR>", function()
   ---@diagnostic disable-next-line: undefined-field
   if vim.v.hlsearch == 1 then
@@ -48,7 +45,6 @@ end)
 
 local group = vim.api.nvim_create_augroup("MyGroup", {})
 
--- Terminal setup
 vim.api.nvim_create_autocmd("TermOpen", {
   group = group,
   callback = function()
@@ -59,11 +55,11 @@ vim.api.nvim_create_autocmd("TermOpen", {
   end,
 })
 
--- vim.api.nvim_create_autocmd({ "BufWritePre" }, {
---   group = group,
---   pattern = "*",
---   command = [[%s/\s\+$//e]],
--- })
+vim.api.nvim_create_autocmd({ "BufWritePre" }, {
+  group = group,
+  pattern = "*",
+  command = [[%s/\s\+$//e]],
+})
 
 set("t", "<esc><esc>", "<c-\\><c-n>")
 set("t", "jj", "<c-\\><c-n>")
