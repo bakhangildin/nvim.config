@@ -21,7 +21,7 @@ opt.number = true
 opt.relativenumber = true
 
 opt.signcolumn = "yes"
-opt.colorcolumn = "80"
+opt.colorcolumn = "100"
 
 opt.ignorecase = true
 opt.smartcase = true
