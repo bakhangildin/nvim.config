@@ -4,7 +4,7 @@ require("mason").setup({ ui = { check_outdated_packages_on_open = false } })
 local conform = require("conform")
 conform.setup {
   formatters_by_ft = {
-    c = {},
+    -- c = {},
 
     go = { "goimports" },
 
@@ -23,7 +23,7 @@ conform.setup {
 
 vim.diagnostic.config {
   float = {
-    focusable = false,
+    focusable = true,
     style = "minimal",
     border = "rounded",
     source = "always",
@@ -78,7 +78,7 @@ require("mason-tool-installer").setup {
   ensure_installed = {
     { "lua-language-server",         version = "3.13.0" },
 
-    { "gopls",                       version = "v0.16.2" },
+    { "gopls",                       version = "v0.24.0" },
     { "goimports",                   version = "v0.27.0" },
 
     -- { "templ",                       version = "v0.2.793" },
@@ -177,10 +177,10 @@ lspconfig.jsonls.setup {
   },
 }
 
-lspconfig.clangd.setup {
-  capabilities = capabilities,
-  filetypes = { "c", "cpp", "objc", "objcpp", "cuda" },
-}
+-- lspconfig.clangd.setup {
+--   capabilities = capabilities,
+--   filetypes = { "c", "cpp", "objc", "objcpp", "cuda" },
+-- }
 
 lspconfig.ols.setup {
   capabilities = capabilities,
