@@ -12,7 +12,12 @@ opt.smarttab = true
 opt.smartindent = true
 opt.expandtab = true
 
-opt.guicursor = "a:block"
+-- opt.guicursor = "a:block"
+opt.guicursor = {
+  "n:block-nCursor",
+  "i:ver25-iCursor",
+  "v:block-vCursor",
+}
 
 opt.list = true
 vim.cmd("set lcs=tab:>\\ ,trail:·,nbsp:+,space:·")

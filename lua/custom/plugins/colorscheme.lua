@@ -42,7 +42,7 @@ return {
     "blazkowolf/gruber-darker.nvim",
     commit = "a2dda61d9c1225e16951a51d6b89795b0ac35cd6",
     priority = 1000,
-    enabled = true,
+    enabled = false,
     config = function()
       require("gruber-darker").setup({
         bold = false,
@@ -61,6 +61,12 @@ return {
         underline = true,
       })
       vim.cmd([[colorscheme gruber-darker]])
+      -- local search_colors = vim.api.nvim_get_hl(0, { name = "Search" })
+      -- search_colors.fg = "#000000"
+      -- vim.api.nvim_set_hl(0, "Cursor", search_colors)
+      -- vim.api.nvim_set_hl(0, "lCursor", search_colors)
+      -- vim.api.nvim_set_hl(0, "CursorIM", search_colors)
+      -- vim.api.nvim_set_hl(0, "TermCursor", search_colors)
     end,
   }
 }
